@@ -22,7 +22,7 @@ Validation: 29 unit tests passed, including pose continuity in all three directi
 
 ## Cloudflare backend and JEV spectator mode
 
-The public Pages game now calls `iron-vow-jev.zancato-t.workers.dev`. The API key is stored as a Worker secret, transferred through Node env loading and Wrangler stdin without displaying the key or reading the env file into the conversation. Worker request validation, body limits, origin handling, inference timeout, and rate-limit paths have seven focused tests; local Workers runtime checks and actual remote JEV inference also passed. A hosted three-personality check verified live JEV, facing, and outage recovery.
+The public Pages game now calls `iron-vow-jev.snowu.workers.dev`. The API key is stored as a Worker secret, transferred through Node env loading and Wrangler stdin without displaying the key or reading the env file into the conversation. Worker request validation, body limits, origin handling, inference timeout, and rate-limit paths have seven focused tests; local Workers runtime checks and actual remote JEV inference also passed. A hosted three-personality check verified live JEV, facing, and outage recovery.
 
 JEV vs JEV uses separate blue/red request state, caches, controllers, and personality selections. Both see their own fighter as self and the other as opponent. Five new tests verify role reversal, concurrent brain isolation, stale response rejection after reset, fresh JEV-only decisions, and independent failure state. All 41 unit tests passed. Human browser input checks remain passing.
 
